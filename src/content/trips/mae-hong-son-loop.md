@@ -37,9 +37,13 @@ itinerary:
     googleMaps: 'https://maps.app.goo.gl/v3dYRBsVBSpRrkCJA'
   - day: 3
     title: 'Ban Jabo - Ban Rak Thai'
+    description:
+      - 'Desde **Ban Jabo**, el recorrido continúa por las carreteras de montaña de **Mae Hong Son**, con una primera parada en el **mirador Ban Luk Khao Lam** para disfrutar de las vistas sobre los valles y las montañas cubiertas de vegetación. Más adelante, un desvío de la carretera **1095** conduce hasta la **cascada Pha Sua**, rodeada de bosque tropical.'
+      - 'La etapa finaliza en **Ban Rak Thai**, uno de los pueblos más bonitos del norte de Tailandia, situado a escasa distancia de la frontera con **Myanmar**. Fundado por antiguos soldados nacionalistas chinos procedentes de la provincia de Yunnan, que se refugiaron en estas montañas tras la guerra civil china, el pueblo conserva una marcada influencia china, tanto en su arquitectura como en su gastronomía y sus tradicionales cultivos de té.'
+      - 'Sus construcciones de estilo yunnanés, distribuidas en las laderas entre plantaciones de té y alrededor de un lago, ofrecen un paisaje muy diferente al del resto de Tailandia. Recomiendo alojarse en alguna de estos resorts situados entre las plantaciones, desde donde se tienen unas magníficas vistas del pueblo y del lago, y dedicar el resto del día a recorrer sus calles con tranquilidad, pasear junto al lago y disfrutar de la gastronomía yunnanesa.'
     km: 70
     wikiloc: 'https://es.wikiloc.com/rutas-motociclismo/mae-hong-son-loop-day-3-296283424'
-    googleMaps: 'https://maps.app.goo.gl/rDST1SupcdhR7rir6'
+    googleMaps: 'https://maps.app.goo.gl/vwKbSDBHSorKg1LY9'
   - day: 4
     title: 'Ban Rak Thai - Mae Hong Son'
     km: 46
