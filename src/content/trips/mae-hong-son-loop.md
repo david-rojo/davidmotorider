@@ -46,21 +46,37 @@ itinerary:
     googleMaps: 'https://maps.app.goo.gl/vwKbSDBHSorKg1LY9'
   - day: 4
     title: 'Ban Rak Thai - Mae Hong Son'
+    description:
+      - 'Con apenas 50 kilómetros, esta es la etapa más corta del viaje, lo que permite disfrutar de las primeras horas de la mañana en **Ban Rak Thai** y degustar un desayuno tradicional yunannés antes de poner rumbo a **Mae Hong Son**, capital de la provincia que da nombre a esta popular ruta en moto del norte de Tailandia.'
+      - 'Una de las paradas más curiosas del día es la _Cámara de Comercio de Mae Hong Son_, donde se puede conseguir un certificado personalizado del Mae Hong Son Loop, famoso por sus 1.864 curvas. Un bonito recuerdo del viaje para quienes recorren estas carreteras en moto.'
+      - 'Merece la pena dedicar el resto del día a conocer la ciudad, situada en un valle rodeado de montañas, y subir hasta el **Wat Phra That Doi Kong Mu**, un templo budista de influencia birmana que destaca por sus dos pagodas blancas y desde donde se puede disfrutar de una magnífica panorámica de Mae Hong Son y las montañas que la rodean.'
     km: 46
     wikiloc: 'https://es.wikiloc.com/rutas-motociclismo/mae-hong-son-loop-day-4-296284351'
     googleMaps: 'https://maps.app.goo.gl/FUSQEdTv8wJBRSRX6'
   - day: 5
     title: 'Mae Hong Son - Mae Sariang'
+    description:
+      - 'Desde **Mae Hong Son**, el viaje toma rumbo sur por la carretera _108_, con una primera parada en el **mirador Pha Bong**, desde donde se pueden contemplar los valles y las montañas de esta región del norte de Tailandia.'
+      - 'A diferencia de las etapas anteriores, este día tiene un mayor protagonismo la conducción, con más de 160 kilómetros de carreteras reviradas que discurren entre montañas, extensas zonas boscosas y pequeñas poblaciones rurales, pasando por **Khun Yuam**.'
+      - 'El recorrido finaliza en **Mae Sariang**, una tranquila localidad situada junto al río Yuam, alejada del ambiente turístico de Pai y que conserva el carácter rural de esta región de Tailandia. Un buen lugar para descansar y disfrutar de la gastronomía local antes de continuar el viaje.'
     km: 162
     wikiloc: 'https://es.wikiloc.com/rutas-motociclismo/mae-hong-son-loop-day-5-296285536'
     googleMaps: 'https://maps.app.goo.gl/YGD7jkLcfne56vvy9'
   - day: 6
     title: 'Mae Sariang - Mae Chaem'
+    description:
+      - 'Desde **Mae Sariang**, el viaje cambia de rumbo hacia el este siguiendo la carretera _108_, que atraviesa una extensa zona montañosa entre bosques y pequeñas poblaciones rurales, con un trazado revirado que invita a disfrutar de la conducción.'
+      - 'De camino, merece la pena detenerse en el **Wat Pian Kusol (Wat Mae Long)**, un templo budista rodeado de vegetación que destaca por sus detalles ornamentales, sus leones guardianes y las figuras de nagas, serpientes mitológicas muy presentes en la arquitectura religiosa tailandesa. En mi caso, fue una de las visitas que más me sorprendió por la belleza del templo y la tranquilidad que se respiraba en el lugar.'
+      - 'El viaje continúa hacia el norte por la carretera _1088_ hasta alcanzar **Mae Chaem**, una tranquila localidad agrícola rodeada de montañas y campos de cultivo, situada en la vertiente occidental del **Doi Inthanon**, la montaña más alta de Tailandia.'
     km: 128
     wikiloc: 'https://es.wikiloc.com/rutas-motociclismo/mae-hong-son-loop-day-6-296286602'
     googleMaps: 'https://maps.app.goo.gl/3p4L57aGEiMiQ6v96'
   - day: 7
     title: 'Mae Chaem - Chiang Mai'
+    description:
+      - 'El último día del viaje comienza en **Mae Chaem**, ascendiendo por la vertiente occidental del **Parque Nacional de Doi Inthanon**. Antes de alcanzar la cima, merece la pena visitar las dos pagodas reales, construidas en honor al rey _Bhumibol Adulyadej_ y a la reina _Sirikit_ con motivo de sus respectivos 60 cumpleaños. Rodeadas de jardines y situadas en plena montaña, ofrecen unas magníficas vistas del parque nacional. No se puede acceder directamente con la moto, por lo que es necesario dejarla en el aparcamiento habilitado y utilizar los autobuses lanzadera que llevan hasta las pagodas.'
+      - 'La subida continúa hasta coronar el Doi Inthanon, que con sus 2.565 metros de altitud es el punto más alto de Tailandia. La vegetación y las temperaturas de esta zona de alta montaña contrastan con el clima tropical que ha acompañado buena parte del viaje.'
+      - 'Durante el descenso, una última parada permite disfrutar de la **cascada Wachirathan**, una de las más impresionantes del parque nacional por la altura de su caída y la fuerza del agua. Desde aquí, el recorrido continúa hasta **Chiang Mai**, donde se devuelve la moto, cerrando así este viaje circular por el norte de **Tailandia**.'
     km: 139
     wikiloc: 'https://es.wikiloc.com/rutas-motociclismo/mae-hong-son-loop-day-7-296287395'
     googleMaps: 'https://maps.app.goo.gl/EztRY7bDEFFk4HY18'
