@@ -8,8 +8,9 @@ category: 'Tailandia'
 tags:
   - Internacional
   - Montaña
+  - Paisajes
 date: '2023-05-07'
-publishedAt: '2026-11-27'
+publishedAt: '2026-12-10'
 lang: 'es'
 type: 'viaje'
 days: 7
@@ -73,6 +74,7 @@ itinerary:
       - 'Desde **Mae Sariang**, el viaje cambia de rumbo hacia el este siguiendo la carretera _108_, que atraviesa una extensa zona montañosa entre bosques y pequeñas poblaciones rurales, con un trazado revirado que invita a disfrutar de la conducción.'
       - 'De camino, merece la pena detenerse en el **Wat Pian Kusol (Wat Mae Long)**, un templo budista rodeado de vegetación que destaca por sus detalles ornamentales, sus leones guardianes y las figuras de nagas, serpientes mitológicas muy presentes en la arquitectura religiosa tailandesa. En mi caso, fue una de las visitas que más me sorprendió por la belleza del templo y la tranquilidad que se respiraba en el lugar.'
       - 'El viaje continúa hacia el norte por la carretera _1088_ hasta alcanzar **Mae Chaem**, una tranquila localidad agrícola rodeada de montañas y campos de cultivo, situada en la vertiente occidental del **Doi Inthanon**, la montaña más alta de Tailandia.'
+    image: '/images/trips/mae-hong-son-loop/itinerario/dia-06.jpg'
     km: 128
     wikiloc: 'https://es.wikiloc.com/rutas-motociclismo/mae-hong-son-loop-day-6-296286602'
     googleMaps: 'https://maps.app.goo.gl/3p4L57aGEiMiQ6v96'
@@ -82,6 +84,7 @@ itinerary:
       - 'El último día del viaje comienza en **Mae Chaem**, ascendiendo por la vertiente occidental del **Parque Nacional de Doi Inthanon**. Antes de alcanzar la cima, merece la pena visitar las dos pagodas reales, construidas en honor al rey _Bhumibol Adulyadej_ y a la reina _Sirikit_ con motivo de sus respectivos 60 cumpleaños. Rodeadas de jardines y situadas en plena montaña, ofrecen unas magníficas vistas del parque nacional. No se puede acceder directamente con la moto, por lo que es necesario dejarla en el aparcamiento habilitado y utilizar los autobuses lanzadera que llevan hasta las pagodas.'
       - 'La subida continúa hasta coronar el Doi Inthanon, que con sus 2.565 metros de altitud es el punto más alto de Tailandia. La vegetación y las temperaturas de esta zona de alta montaña contrastan con el clima tropical que ha acompañado buena parte del viaje.'
       - 'Durante el descenso, una última parada permite disfrutar de la **cascada Wachirathan**, una de las más impresionantes del parque nacional por la altura de su caída y la fuerza del agua. Desde aquí, el recorrido continúa hasta **Chiang Mai**, donde se devuelve la moto, cerrando así este viaje circular por el norte de **Tailandia**.'
+    image: '/images/trips/mae-hong-son-loop/itinerario/dia-07.jpg'
     km: 139
     wikiloc: 'https://es.wikiloc.com/rutas-motociclismo/mae-hong-son-loop-day-7-296287395'
     googleMaps: 'https://maps.app.goo.gl/EztRY7bDEFFk4HY18'
@@ -91,6 +94,7 @@ tips:
   - 'Evitar burning season'
   - 'Dias extra para conocer Chiang Mai'
   - 'Día extra para santuario de elefantes'
+  - 'Ruta express 4 días'
 
 gallery:
   - src: '/images/trips/mae-hong-son-loop/galeria/crf-curvas.jpg'
@@ -113,6 +117,21 @@ gallery:
 
   - src: '/images/trips/mae-hong-son-loop/galeria/wat-phra-that-doi-kong-mu.jpg'
     alt: 'Wat Phra That Doi Kong Mu'
+
+  - src: '/images/trips/mae-hong-son-loop/galeria/leon-wat-pian-kusol.jpg'
+    alt: 'León en Wat Pian Kusol'
+
+  - src: '/images/trips/mae-hong-son-loop/galeria/naga-wat-pian-kusol.jpg'
+    alt: 'Naga en Wat Pian Kusol'
+
+  - src: '/images/trips/mae-hong-son-loop/galeria/pagoda-doi-inthanon.jpg'
+    alt: 'Pagoda del Rey en Doi Inthanon'
+  
+  - src: '/images/trips/mae-hong-son-loop/galeria/cima-doi-inthanon.jpg'
+    alt: 'Cima del Doi Inthanon'
+
+  - src: '/images/trips/mae-hong-son-loop/galeria/catarata-wachirathan.jpg'
+    alt: 'Catarata Wachirathan'
 ---
 
 Contenido pendiente de completar con el relato y los datos del viaje.
